@@ -1,0 +1,16 @@
+{
+  "title": "Neurology visit for headaches",
+  "description": "Sandra Kowalski, 44, seen in neurology for new headaches and a possible seizure: an MRI brain within 4 weeks, a sleep medicine referral, a new topiramate prescription and an 8-week return. The EEG in the note was declined in a phone call 3 days later.",
+  "patient": {
+    "name": "Sandra Kowalski",
+    "dob": "1982-06-11",
+    "sex": "female"
+  },
+  "visit": {
+    "date": "2026-11-03",
+    "setting": "Neurology new patient visit"
+  },
+  "scanned": [
+    2
+  ]
+}

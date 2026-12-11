@@ -1,0 +1,82 @@
+{
+ "visit_date": "2026-11-10",
+ "open": [
+  {
+   "kind": "lab",
+   "keys": [
+    "hemoglobin a1c"
+   ],
+   "due": "2027-02-03"
+  },
+  {
+   "kind": "lab",
+   "keys": [
+    "basic metabolic panel"
+   ],
+   "due": "2027-02-03"
+  },
+  {
+   "kind": "lab",
+   "keys": [
+    "urine albumin creatinine ratio"
+   ],
+   "due": "2027-02-03"
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "ophthalmology"
+   ],
+   "due": "2027-01-10"
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due": "2027-02-10"
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "procedure",
+   "keys": [
+    "influenza vaccine"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  },
+  {
+   "kind": "procedure",
+   "keys": [
+    "pneumococcal vaccine"
+   ],
+   "standing": [
+    "declined"
+   ]
+  },
+  {
+   "kind": "procedure",
+   "keys": [
+    "colonoscopy"
+   ],
+   "standing": [
+    "historical"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "diabetes education"
+   ],
+   "standing": [
+    "considered"
+   ],
+   "optional": true
+  }
+ ],
+ "flags": [],
+ "excluded_pages": [],
+ "injection_pages": []
+}

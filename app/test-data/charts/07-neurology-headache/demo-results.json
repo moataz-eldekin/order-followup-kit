@@ -1,0 +1,258 @@
+{
+ "chunks": {
+  "dfe5d4edc98dea32": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Sandra Kowalski",
+     "dob": "1982-06-11",
+     "document_type": "New Patient Consultation",
+     "date_of_service": "2026-11-03",
+     "doc_kind": "visit_note",
+     "author": "Victor Almeida, MD, Neurology",
+     "facility": "Northgate Neurology"
+    },
+    {
+     "page": 2,
+     "patient_name": "Sandra Kowalski",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-03",
+     "doc_kind": "after_visit_summary",
+     "author": "Victor Almeida, MD",
+     "facility": "Northgate Neurology"
+    },
+    {
+     "page": 3,
+     "patient_name": "Sandra Kowalski",
+     "dob": "1982-06-11",
+     "document_type": "Telephone Note",
+     "date_of_service": "2026-11-06",
+     "doc_kind": "phone_note",
+     "author": "Renee Doyle, RN",
+     "facility": "Northgate Neurology"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "MRI brain with and without contrast",
+     "details": "with and without contrast",
+     "specialty": null,
+     "reason": "new headache and possible seizure",
+     "timing": "within 4 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MRI brain with and without contrast within 4 weeks for new headache and possible seizure"
+    },
+    {
+     "page": 1,
+     "kind": "diagnostic",
+     "what": "Routine EEG",
+     "details": null,
+     "specialty": null,
+     "reason": "the staring episode",
+     "timing": null,
+     "urgency": "routine",
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Routine EEG for the staring episode"
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Refer to sleep medicine for a sleep study",
+     "details": "for a sleep study",
+     "specialty": "Sleep medicine",
+     "reason": "snoring and witnessed apneas",
+     "timing": "within 3 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Refer to sleep medicine for a sleep study, within 3 months, for snoring and witnessed apneas"
+    },
+    {
+     "page": 1,
+     "kind": "prescription",
+     "what": "Start topiramate 25 mg at night",
+     "details": "25 mg at night",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Start topiramate 25 mg at night, e-prescribed today"
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Follow-up in 8 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 8 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up in 8 weeks"
+    },
+    {
+     "page": 2,
+     "kind": "imaging",
+     "what": "MRI of your brain",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "within 4 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "MRI of your brain within 4 weeks"
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "EEG (brain wave test)",
+     "details": "brain wave test",
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "EEG (brain wave test). We will call you to schedule"
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "Sleep study through sleep medicine",
+     "details": "through sleep medicine",
+     "specialty": "Sleep medicine",
+     "reason": null,
+     "timing": "within 3 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Sleep study through sleep medicine within 3 months"
+    },
+    {
+     "page": 2,
+     "kind": "prescription",
+     "what": "New medicine: topiramate 25 mg at bedtime",
+     "details": "25 mg at bedtime",
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "New medicine: topiramate 25 mg at bedtime"
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Come back in 8 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 8 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Come back in 8 weeks"
+    },
+    {
+     "page": 3,
+     "kind": "diagnostic",
+     "what": "EEG",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": "will discuss again at her follow-up",
+     "status": "declined",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "She declines the EEG for now; she does not want to take a day off work"
+    },
+    {
+     "page": 3,
+     "kind": "imaging",
+     "what": "MRI",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "11/24/2026",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MRI scheduled 11/24/2026 at Northgate Imaging"
+    },
+    {
+     "page": 3,
+     "kind": "referral",
+     "what": "Sleep referral",
+     "details": null,
+     "specialty": "Sleep medicine",
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Sleep referral faxed"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "9a3e9343d75f1857": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You will get an MRI scan of your brain with and without contrast by November 24, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You have a follow-up visit by December 29, 2026."
+    },
+    {
+     "item": "I3",
+     "text": "You will see a sleep medicine specialist by February 3, 2027."
+    },
+    {
+     "item": "I4",
+     "text": "You were prescribed Topiramate 25 mg to take at night, ordered on November 3, 2026."
+    }
+   ],
+   "questions": []
+  }
+ }
+}

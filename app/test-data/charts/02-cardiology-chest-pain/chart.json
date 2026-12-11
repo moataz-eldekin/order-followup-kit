@@ -1,0 +1,16 @@
+{
+  "title": "Cardiology visit for chest pain",
+  "description": "Harold Brennan, 67, seen by cardiology for exertional chest pain: a stress echo within 2 weeks, a Holter monitor this week, a fasting lipid panel, a new statin and a return visit. A cardiac MRI is ordered only if the stress echo is abnormal, and the ECG was done today.",
+  "patient": {
+    "name": "Harold Brennan",
+    "dob": "1959-07-30",
+    "sex": "male"
+  },
+  "visit": {
+    "date": "2026-11-17",
+    "setting": "Cardiology new patient visit"
+  },
+  "scanned": [
+    2
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "visit_date": "2026-11-05",
+ "open": [
+  {
+   "kind": "referral",
+   "keys": [
+    "physical therapy"
+   ],
+   "due": "2026-11-12"
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due": "2026-12-17"
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "imaging",
+   "keys": [
+    "mri lumbar spine"
+   ],
+   "standing": [
+    "cancelled"
+   ],
+   "flags": [
+    "reversed"
+   ]
+  },
+  {
+   "kind": "imaging",
+   "keys": [
+    "x-ray knee",
+    "x-ray knee right"
+   ],
+   "standing": [
+    "other_person"
+   ],
+   "flags": [
+    "other_person"
+   ]
+  }
+ ],
+ "flags": [
+  "reversed",
+  "other_person"
+ ],
+ "excluded_pages": [],
+ "injection_pages": []
+}

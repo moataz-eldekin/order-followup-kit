@@ -1,0 +1,282 @@
+{
+ "chunks": {
+  "828fe1269148a0ff": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Denise Albright",
+     "dob": "1965-02-14",
+     "document_type": "Office Visit Note",
+     "date_of_service": "2026-11-10",
+     "doc_kind": "visit_note",
+     "author": "Paul Reyes, MD, Family Medicine",
+     "facility": "Maple Ridge Family Medicine"
+    },
+    {
+     "page": 2,
+     "patient_name": "Denise Albright",
+     "dob": "1965-02-14",
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-10",
+     "doc_kind": "after_visit_summary",
+     "author": "Paul Reyes, MD",
+     "facility": "Maple Ridge Family Medicine"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Influenza vaccine",
+     "details": "left deltoid",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Influenza vaccine: given today in clinic, left deltoid."
+    },
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Pneumococcal vaccine",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "declined",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Pneumococcal vaccine: offered today. Patient declined"
+    },
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Colonoscopy",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "03/2023",
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Colonoscopy 03/2023, normal (Dr. Haddad). Not due."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Hemoglobin A1c",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before the next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Hemoglobin A1c, BMP and urine albumin/creatinine ratio before the next visit."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "BMP",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before the next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Hemoglobin A1c, BMP and urine albumin/creatinine ratio before the next visit."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Urine albumin/creatinine ratio",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before the next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Hemoglobin A1c, BMP and urine albumin/creatinine ratio before the next visit."
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Referral to ophthalmology",
+     "details": null,
+     "specialty": "Ophthalmology",
+     "reason": "annual diabetic eye exam",
+     "timing": "within 2 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Refer to ophthalmology for annual diabetic eye exam, within 2 months."
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Diabetes education class",
+     "details": null,
+     "specialty": "Diabetes education",
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "considered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Discussed the diabetes education class at the hospital. She will think about it"
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Follow-up in 3 months",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "3 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up in 3 months."
+    },
+    {
+     "page": 2,
+     "kind": "procedure",
+     "what": "Flu shot",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "You got: your flu shot."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "A1c",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before your next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Blood and urine tests (Alc, basic metabolic panel, urine albumin) before your next visit."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Basic metabolic panel",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before your next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Blood and urine tests (Alc, basic metabolic panel, urine albumin) before your next visit."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Urine albumin",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "before your next visit",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Blood and urine tests (Alc, basic metabolic panel, urine albumin) before your next visit."
+    },
+    {
+     "page": 2,
+     "kind": "referral",
+     "what": "Eye exam with an eye doctor (ophthalmology)",
+     "details": null,
+     "specialty": "Ophthalmology",
+     "reason": "diabetic eye exam",
+     "timing": "within 2 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Eye exam with an eye doctor (ophthalmology) within 2 months. Our referral staff will call you."
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Come back to see Dr. Reyes in 3 months",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "3 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Come back to see Dr. Reyes in 3 months."
+    }
+   ]
+  }
+ },
+ "notes": {
+  "2e9734dca7cb73b6": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You have a visit with the eye doctor (ophthalmology) for your yearly diabetic eye exam by January 10, 2027."
+    },
+    {
+     "item": "I2",
+     "text": "You need a 3-month blood sugar test (A1c) before your next visit, by February 10, 2027."
+    },
+    {
+     "item": "I3",
+     "text": "You need a blood test for kidneys and salts before your next visit, by February 10, 2027."
+    },
+    {
+     "item": "I4",
+     "text": "You need a urine protein test before your next visit, by February 10, 2027."
+    },
+    {
+     "item": "I5",
+     "text": "You have a follow-up visit by February 10, 2027."
+    }
+   ],
+   "questions": []
+  }
+ }
+}

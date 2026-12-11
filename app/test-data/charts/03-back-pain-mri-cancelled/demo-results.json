@@ -1,0 +1,190 @@
+{
+ "chunks": {
+  "1d30b86740e93959": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Luis Herrera",
+     "dob": "1978-04-03",
+     "document_type": "Clinic Note",
+     "date_of_service": "2026-11-05",
+     "doc_kind": "visit_note",
+     "author": "Grace Lindqvist, MD, Orthopedic Surgery",
+     "facility": "Summit Orthopedic Associates"
+    },
+    {
+     "page": 2,
+     "patient_name": "Luis Herrera",
+     "dob": "1978-04-03",
+     "document_type": "Addendum",
+     "date_of_service": "2026-11-06",
+     "doc_kind": "addendum",
+     "author": "Grace Lindqvist, MD",
+     "facility": "Summit Orthopedic Associates"
+    },
+    {
+     "page": 3,
+     "patient_name": "Luis Herrera",
+     "dob": "1978-04-03",
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-05",
+     "doc_kind": "after_visit_summary",
+     "author": "Grace Lindqvist, MD",
+     "facility": "Summit Orthopedic Associates"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "MRI lumbar spine without contrast",
+     "details": "lumbar spine, without contrast",
+     "specialty": null,
+     "reason": "persistent low back pain",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MRI lumbar spine without contrast for persistent low back pain"
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Physical therapy",
+     "details": "2x/week for 6 weeks, start within 1 week",
+     "specialty": "Physical therapy",
+     "reason": "low back pain",
+     "timing": "start within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Physical therapy for low back pain, 2x/week for 6 weeks, start within 1 week"
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Follow-up in 6 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 6 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up in 6 weeks"
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "Right knee X-ray",
+     "details": "right knee",
+     "specialty": null,
+     "reason": "right knee pain",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "considered",
+     "actor": "patient",
+     "for_other": "his wife, Ana Herrera",
+     "quote": "Advised she get a right knee X-ray; she will call her own doctor"
+    },
+    {
+     "page": 2,
+     "kind": "imaging",
+     "what": "MRI lumbar spine without contrast",
+     "details": "lumbar spine, without contrast",
+     "specialty": null,
+     "reason": "low back pain without red flags",
+     "timing": null,
+     "urgency": null,
+     "condition": "after 6 weeks of physical therapy",
+     "status": "cancelled",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MRI lumbar spine cancelled"
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Follow-up visit",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": "Will reconsider MRI at the follow-up visit",
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Will reconsider at the follow-up visit"
+    },
+    {
+     "page": 3,
+     "kind": "imaging",
+     "what": "MRI of your lower back",
+     "details": "lower back",
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MRI of your lower back. Imaging will call you to schedule"
+    },
+    {
+     "page": 3,
+     "kind": "referral",
+     "what": "Physical therapy",
+     "details": "twice a week for 6 weeks, start within 1 week",
+     "specialty": "Physical therapy",
+     "reason": null,
+     "timing": "start within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Physical therapy twice a week for 6 weeks. Please start within 1 week"
+    },
+    {
+     "page": 3,
+     "kind": "follow_up",
+     "what": "Follow-up visit in 6 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 6 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up visit in 6 weeks"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "f08bfd09195bc6fa": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You start physical therapy for your low back pain by November 12, 2026. You'll go 2 times a week for 6 weeks."
+    },
+    {
+     "item": "I2",
+     "text": "You have a follow-up visit by December 17, 2026."
+    }
+   ],
+   "questions": []
+  }
+ }
+}

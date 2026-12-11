@@ -1,0 +1,64 @@
+{
+ "visit_date": "2026-11-03",
+ "open": [
+  {
+   "kind": "imaging",
+   "keys": [
+    "mri brain"
+   ],
+   "due_any": [
+    "2026-12-01",
+    "2026-11-24"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "sleep medicine"
+   ],
+   "due": "2027-02-03"
+  },
+  {
+   "kind": "prescription",
+   "keys": [
+    "topiramate"
+   ],
+   "due": null,
+   "optional_due": true
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due": "2026-12-29"
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "diagnostic",
+   "keys": [
+    "eeg"
+   ],
+   "standing": [
+    "declined"
+   ],
+   "flags": [
+    "reversed"
+   ]
+  }
+ ],
+ "optional": [
+  {
+   "kind": "diagnostic",
+   "keys": [
+    "sleep study"
+   ]
+  }
+ ],
+ "flags": [
+  "reversed"
+ ],
+ "excluded_pages": [],
+ "injection_pages": []
+}

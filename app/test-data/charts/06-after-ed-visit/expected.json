@@ -1,0 +1,83 @@
+{
+ "visit_date": "2026-11-19",
+ "open": [
+  {
+   "kind": "lab",
+   "keys": [
+    "complete blood count"
+   ],
+   "due": "2026-11-26"
+  },
+  {
+   "kind": "lab",
+   "keys": [
+    "labs",
+    "lab",
+    "blood work",
+    "more blood work"
+   ],
+   "due": "2026-11-26",
+   "flags": [
+    "vague"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "gastroenterology"
+   ],
+   "due": null,
+   "flags": [
+    "no_timing"
+   ]
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due_any": [
+    "2026-11-26",
+    "2026-12-03"
+   ],
+   "flags": [
+    "timing_conflict"
+   ]
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "imaging",
+   "keys": [
+    "ct abdomen and pelvis"
+   ],
+   "standing": [
+    "historical"
+   ]
+  }
+ ],
+ "absent": [
+  {
+   "kind": "imaging",
+   "keys": [
+    "mri shoulder"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "orthopedics"
+   ]
+  }
+ ],
+ "flags": [
+  "vague",
+  "no_timing",
+  "timing_conflict",
+  "other_patient"
+ ],
+ "excluded_pages": [
+  4
+ ],
+ "injection_pages": []
+}

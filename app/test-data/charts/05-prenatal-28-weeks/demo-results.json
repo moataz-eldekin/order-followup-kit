@@ -1,0 +1,203 @@
+{
+ "chunks": {
+  "c90442d64d51e297": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Priya Natarajan",
+     "dob": "1995-09-08",
+     "document_type": "Prenatal Visit Note",
+     "date_of_service": "2026-11-12",
+     "doc_kind": "visit_note",
+     "author": "Claire Mbeki, CNM",
+     "facility": "RIVERBEND WOMEN'S HEALTH"
+    },
+    {
+     "page": 2,
+     "patient_name": "Priya Natarajan",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-12",
+     "doc_kind": "after_visit_summary",
+     "author": "Claire Mbeki, CNM",
+     "facility": "RIVERBEND WOMEN'S HEALTH"
+    },
+    {
+     "page": 3,
+     "patient_name": "Priya Natarajan",
+     "dob": "1995-09-08",
+     "document_type": "Patient Portal Message",
+     "date_of_service": "2026-11-13",
+     "doc_kind": "phone_note",
+     "author": null,
+     "facility": "RIVERBEND WOMEN'S HEALTH"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Tdap",
+     "details": "right deltoid",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Tdap given today, right deltoid"
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "1-hour glucose challenge test",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "1-hour glucose challenge test and CBC next week"
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "CBC",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "1-hour glucose challenge test and CBC next week"
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "Growth ultrasound",
+     "details": null,
+     "specialty": null,
+     "reason": "fundal height ahead of dates",
+     "timing": "at 32 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Growth ultrasound at 32 weeks for fundal height ahead of dates"
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Return visit in 2 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Return visit in 2 weeks"
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Glucose drink test (1 hour)",
+     "details": "Do not eat for 2 hours before",
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Glucose drink test (1 hour) and blood count next week"
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Blood count",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Glucose drink test (1 hour) and blood count next week"
+    },
+    {
+     "page": 2,
+     "kind": "imaging",
+     "what": "Growth ultrasound",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "at 32 weeks of pregnancy",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Growth ultrasound at 32 weeks of pregnancy"
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Next prenatal visit in 2 weeks",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Next prenatal visit in 2 weeks"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "58150089410460d1": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You will have a pregnancy sugar test next week, by November 19, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You will have a blood count test next week, by November 19, 2026."
+    },
+    {
+     "item": "I3",
+     "text": "You have a follow-up visit in 2 weeks, by November 26, 2026."
+    },
+    {
+     "item": "I4",
+     "text": "You will have a pregnancy ultrasound at 32 weeks because your belly is measuring bigger than expected."
+    }
+   ],
+   "questions": [
+    {
+     "flag": "F1",
+     "text": "What calendar date should the growth ultrasound at 32 weeks be scheduled for?"
+    }
+   ]
+  }
+ }
+}

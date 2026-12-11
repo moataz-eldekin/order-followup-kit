@@ -1,0 +1,16 @@
+{
+  "title": "Primary care visit after an ED visit",
+  "description": "Gerald Whitfield, 55, seen 5 days after an ED visit for dark stools: a repeat CBC in a week, labs with no test named, a GI referral with no date, and a follow-up the note puts at 1 week while the after visit summary says 2. The CT from the ED is already done, and a faxed page about another patient is in the stack.",
+  "patient": {
+    "name": "Gerald Whitfield",
+    "dob": "1971-01-26",
+    "sex": "male"
+  },
+  "visit": {
+    "date": "2026-11-19",
+    "setting": "Follow-up after an emergency visit"
+  },
+  "scanned": [
+    4
+  ]
+}

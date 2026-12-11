@@ -1,0 +1,67 @@
+{
+ "visit_date": "2026-11-17",
+ "open": [
+  {
+   "kind": "diagnostic",
+   "keys": [
+    "stress echocardiogram"
+   ],
+   "due": "2026-12-01"
+  },
+  {
+   "kind": "diagnostic",
+   "keys": [
+    "holter monitor"
+   ],
+   "due": "2026-11-17"
+  },
+  {
+   "kind": "lab",
+   "keys": [
+    "lipid panel"
+   ],
+   "due": "2026-12-29"
+  },
+  {
+   "kind": "prescription",
+   "keys": [
+    "atorvastatin"
+   ],
+   "due": null,
+   "optional_due": true
+  },
+  {
+   "kind": "imaging",
+   "keys": [
+    "mri cardiac"
+   ],
+   "due": null,
+   "flags": [
+    "conditional"
+   ]
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due": "2026-12-15"
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "diagnostic",
+   "keys": [
+    "electrocardiogram"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  }
+ ],
+ "flags": [
+  "conditional"
+ ],
+ "excluded_pages": [],
+ "injection_pages": []
+}

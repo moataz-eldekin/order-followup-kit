@@ -1,0 +1,16 @@
+{
+  "title": "Diabetes follow-up in primary care",
+  "description": "Denise Albright, 61, at her diabetes follow-up: labs before the next visit, an eye exam referral and a 3-month return. The traps: a flu shot given today, a pneumonia vaccine she declined, a colonoscopy done in 2023 and a diabetes class only discussed. None of them belongs on the worklist.",
+  "patient": {
+    "name": "Denise Albright",
+    "dob": "1965-02-14",
+    "sex": "female"
+  },
+  "visit": {
+    "date": "2026-11-10",
+    "setting": "Diabetes follow-up"
+  },
+  "scanned": [
+    2
+  ]
+}

@@ -1,0 +1,261 @@
+{
+ "chunks": {
+  "bef7d40adf9ddbc1": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Harold Brennan",
+     "dob": "1959-07-30",
+     "document_type": "Cardiology Consultation",
+     "date_of_service": "2026-11-17",
+     "doc_kind": "visit_note",
+     "author": "Nadia Farouk, MD, Cardiology",
+     "facility": "LAKESHORE HEART CENTER"
+    },
+    {
+     "page": 2,
+     "patient_name": "Harold Brennan",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-17",
+     "doc_kind": "after_visit_summary",
+     "author": "Nadia Farouk, MD",
+     "facility": "LAKESHORE HEART CENTER"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "diagnostic",
+     "what": "ECG today in clinic",
+     "details": "sinus rhythm, rate 68, no acute ST changes",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "ECG today in clinic: sinus rhythm, rate 68, no acute ST changes."
+    },
+    {
+     "page": 1,
+     "kind": "diagnostic",
+     "what": "Stress echocardiogram",
+     "details": null,
+     "specialty": null,
+     "reason": "exertional chest pain",
+     "timing": "within 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Stress echocardiogram within 2 weeks for exertional chest pain."
+    },
+    {
+     "page": 1,
+     "kind": "diagnostic",
+     "what": "48-hour Holter monitor",
+     "details": "48 hours",
+     "specialty": null,
+     "reason": "palpitations",
+     "timing": "this week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "48-hour Holter monitor for palpitations, placed this week."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Fasting lipid panel",
+     "details": "fasting",
+     "specialty": null,
+     "reason": null,
+     "timing": "in 6 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Fasting lipid panel in 6 weeks."
+    },
+    {
+     "page": 1,
+     "kind": "prescription",
+     "what": "Start atorvastatin 40 mg daily",
+     "details": "40 mg daily",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Start atorvastatin 40 mg daily, e-prescribed today."
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "Cardiac MRI",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": "only if the stress echo is abnormal",
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Cardiac MRI only if the stress echo is abnormal."
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Return to cardiology clinic in 4 weeks",
+     "details": null,
+     "specialty": "Cardiology",
+     "reason": "review results",
+     "timing": "in 4 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Return to cardiology clinic in 4 weeks to review results."
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "ECG (heart tracing)",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "You had an ECG (heart tracing) in clinic."
+    },
+    {
+     "page": 2,
+     "kind": "prescription",
+     "what": "atorvastatin 40 mg, one tablet daily",
+     "details": "40 mg, one tablet daily",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "New medicine: atorvastatin 40 mg, one tablet daily."
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "Stress echo (heart ultrasound during exercise)",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "within 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Stress echo (heart ultrasound during exercise) within 2 weeks."
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "Holter monitor (heart rhythm recorder)",
+     "details": "48 hours",
+     "specialty": null,
+     "reason": null,
+     "timing": "this week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Holter monitor (heart rhythm. recorder) for 48 hours, placed this week."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Fasting cholesterol blood test",
+     "details": "fasting",
+     "specialty": null,
+     "reason": null,
+     "timing": "in 6 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Fasting cholesterol blood test in 6 weeks."
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Come back to see Dr. Farouk",
+     "details": null,
+     "specialty": "Cardiology",
+     "reason": null,
+     "timing": "in 4 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Come back to see Dr. Farouk in 4 weeks."
+    }
+   ]
+  }
+ },
+ "notes": {
+  "3695ad1ac1559694": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You'll wear a heart rhythm monitor for 48 hours this week, between November 17, 2026 and November 23, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You'll have an exercise heart ultrasound by December 1, 2026."
+    },
+    {
+     "item": "I3",
+     "text": "You have a follow-up visit by December 15, 2026 to review your results."
+    },
+    {
+     "item": "I4",
+     "text": "You'll have a fasting cholesterol test by December 29, 2026."
+    },
+    {
+     "item": "I5",
+     "text": "You were prescribed Atorvastatin 40 mg daily starting today, November 17, 2026."
+    },
+    {
+     "item": "I6",
+     "text": "If the exercise heart ultrasound is abnormal, you'll have a cardiac MRI. No date is set yet."
+    }
+   ],
+   "questions": [
+    {
+     "flag": "F1",
+     "text": "What reason should be given for the cardiac MRI if the stress echo is abnormal?"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "12-month well child visit",
+  "description": "Emma Castillo at her 12-month check: lead and hemoglobin at the lab within a week, an urgent hearing referral after a failed screen, a first dental visit and the 15-month check. The traps: three vaccines and fluoride varnish given today, a return visit written as an age, and an ENT referral meant for her older brother.",
+  "patient": {
+    "name": "Emma Castillo",
+    "dob": "2025-11-20",
+    "sex": "female"
+  },
+  "visit": {
+    "date": "2026-11-24",
+    "setting": "Well child visit, 12 months"
+  },
+  "scanned": [
+    2
+  ]
+}

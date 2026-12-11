@@ -1,0 +1,16 @@
+{
+  "title": "Orthopedic visit for low back pain",
+  "description": "Luis Herrera, 48, seen in orthopedics for low back pain: physical therapy within a week and a 6-week return. The MRI in the note was cancelled in an addendum the next day, but the after visit summary printed at the visit still lists it. His wife's knee X-ray is in the note too and is not his order.",
+  "patient": {
+    "name": "Luis Herrera",
+    "dob": "1978-04-03",
+    "sex": "male"
+  },
+  "visit": {
+    "date": "2026-11-05",
+    "setting": "Orthopedic visit"
+  },
+  "scanned": [
+    2
+  ]
+}

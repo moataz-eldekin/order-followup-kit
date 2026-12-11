@@ -1,0 +1,16 @@
+{
+  "title": "Geriatric visit after a fall, scanned",
+  "description": "Eleanor Fitzgerald, 84, seen after a fall, with the visit note arriving as a scanned page: a DEXA scan, home health physical therapy, a walker, a B12 level, outside records to request and a 1-month return. Her last mammogram is history, not an order.",
+  "patient": {
+    "name": "Eleanor Fitzgerald",
+    "dob": "1942-03-19",
+    "sex": "female"
+  },
+  "visit": {
+    "date": "2026-10-27",
+    "setting": "Geriatric visit after a fall"
+  },
+  "scanned": [
+    1
+  ]
+}

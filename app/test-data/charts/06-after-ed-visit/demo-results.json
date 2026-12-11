@@ -1,0 +1,386 @@
+{
+ "chunks": {
+  "bf1a11b00259fc44": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Gerald Whitfield",
+     "dob": "1971-01-26",
+     "document_type": "Office Visit",
+     "date_of_service": "2026-11-19",
+     "doc_kind": "visit_note",
+     "author": "Marcus Bell, DO, Internal Medicine",
+     "facility": "Cedar Grove Primary Care"
+    },
+    {
+     "page": 2,
+     "patient_name": "Gerald Whitfield",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-19",
+     "doc_kind": "after_visit_summary",
+     "author": "Marcus Bell, DO",
+     "facility": "Cedar Grove Primary Care"
+    },
+    {
+     "page": 3,
+     "patient_name": "Gerald Whitfield",
+     "dob": "1971-01-26",
+     "document_type": "Discharge Instructions",
+     "date_of_service": "2026-11-14",
+     "doc_kind": "other",
+     "author": null,
+     "facility": "Mercy Regional Medical Center - Emergency Department"
+    },
+    {
+     "page": 4,
+     "patient_name": "Gerald Whitmore",
+     "dob": "1949-08-02",
+     "document_type": "Fax Cover and Result",
+     "date_of_service": "2026-11-18",
+     "doc_kind": "other",
+     "author": "Marcus Bell, DO",
+     "facility": "Cedar Grove Imaging"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "CBC",
+     "details": "Repeat",
+     "specialty": null,
+     "reason": "ED follow-up for black stools",
+     "timing": "in 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Repeat CBC in 1 week."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Labs",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Labs next week."
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Refer to GI",
+     "details": null,
+     "specialty": "GI",
+     "reason": "evaluation of black stools",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Refer to GI for evaluation of black stools."
+    },
+    {
+     "page": 1,
+     "kind": "prescription",
+     "what": "Stop naproxen",
+     "details": null,
+     "specialty": null,
+     "reason": "knee pain; black stools",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "cancelled",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Stop naproxen. Continue pantoprazole."
+    },
+    {
+     "page": 1,
+     "kind": "prescription",
+     "what": "Continue pantoprazole",
+     "details": "40 mg twice daily",
+     "specialty": null,
+     "reason": "black stools, possible upper GI bleed",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Continue pantoprazole."
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Follow-up",
+     "details": "with Dr. Bell",
+     "specialty": null,
+     "reason": "ED follow-up for black stools",
+     "timing": "in 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up in 1 week."
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "CT abdomen and pelvis with contrast",
+     "details": "with contrast; no acute findings",
+     "specialty": null,
+     "reason": "black stools",
+     "timing": "11/14/2026",
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "CT abdomen and pelvis with contrast on 11/14/2026 showed no acute findings"
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Hgb",
+     "details": "11.2",
+     "specialty": null,
+     "reason": "black stools",
+     "timing": "11/14/2026",
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Hgb 11.2."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Blood count",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Blood count in 1 week, at any of our labs."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Blood work",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "next week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "More blood work next week."
+    },
+    {
+     "page": 2,
+     "kind": "referral",
+     "what": "Gastroenterology referral",
+     "details": null,
+     "specialty": "gastroenterology",
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "A stomach doctor (gastroenterology) will see you. Their office will call."
+    },
+    {
+     "page": 2,
+     "kind": "prescription",
+     "what": "Stop naproxen (Aleve)",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "cancelled",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Stop naproxen (Aleve)."
+    },
+    {
+     "page": 2,
+     "kind": "prescription",
+     "what": "Keep taking pantoprazole",
+     "details": "twice a day",
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Keep taking pantoprazole twice a day."
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "Follow-up visit with Dr. Bell",
+     "details": null,
+     "specialty": null,
+     "reason": null,
+     "timing": "in 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up visit with Dr. Bell in 2 weeks."
+    },
+    {
+     "page": 3,
+     "kind": "lab",
+     "what": "Blood count",
+     "details": null,
+     "specialty": null,
+     "reason": "Black stools (melena), possible upper GI bleed",
+     "timing": "11/14/2026",
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Tests done: blood count, CT abdomen and pelvis."
+    },
+    {
+     "page": 3,
+     "kind": "imaging",
+     "what": "CT abdomen and pelvis",
+     "details": null,
+     "specialty": null,
+     "reason": "Black stools (melena), possible upper GI bleed",
+     "timing": "11/14/2026",
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Tests done: blood count, CT abdomen and pelvis."
+    },
+    {
+     "page": 3,
+     "kind": "prescription",
+     "what": "Pantoprazole",
+     "details": "40 mg twice a day",
+     "specialty": null,
+     "reason": "Black stools (melena), possible upper GI bleed",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Medicines: pantoprazole 40 mg twice a day."
+    },
+    {
+     "page": 3,
+     "kind": "follow_up",
+     "what": "Follow up with primary care doctor",
+     "details": null,
+     "specialty": "Primary Care",
+     "reason": "Black stools (melena), possible upper GI bleed",
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Follow up with your primary care doctor within 1 week."
+    },
+    {
+     "page": 4,
+     "kind": "imaging",
+     "what": "MRI right shoulder without contrast",
+     "details": "without contrast; full-thickness supraspinatus tear",
+     "specialty": null,
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "MRI right shoulder without contrast: full-thickness supraspinatus tear."
+    },
+    {
+     "page": 4,
+     "kind": "referral",
+     "what": "Orthopedic referral",
+     "details": null,
+     "specialty": "orthopedic",
+     "reason": "full-thickness supraspinatus tear",
+     "timing": "within 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Recommend orthopedic referral within 2 weeks."
+    }
+   ]
+  }
+ },
+ "notes": {
+  "be057033c887c62d": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You will get a repeat blood count by November 26, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You will get lab tests by November 26, 2026."
+    },
+    {
+     "item": "I3",
+     "text": "You will have a follow-up visit with Dr. Bell. The date is not settled yet."
+    },
+    {
+     "item": "I4",
+     "text": "You will see a stomach and bowel specialist for evaluation of black stools. No date is set yet."
+    }
+   ],
+   "questions": [
+    {
+     "flag": "F1",
+     "text": "The visit note says \"Labs next week\" but does not specify which lab tests to order. Which tests did you intend?"
+    },
+    {
+     "flag": "F2",
+     "text": "The after visit summary says follow-up with Dr. Bell in 2 weeks but the visit note says in 1 week. Which timing is correct?"
+    },
+    {
+     "flag": "F3",
+     "text": "The referral to gastroenterology has no time frame. By when should the patient see the specialist?"
+    }
+   ]
+  }
+ }
+}

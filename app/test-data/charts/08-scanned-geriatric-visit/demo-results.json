@@ -1,0 +1,301 @@
+{
+ "chunks": {
+  "6b16065c56e09c0c": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Eleanor Fitzgerald",
+     "dob": "1942-03-19",
+     "document_type": "Office Note",
+     "date_of_service": "2026-10-27",
+     "doc_kind": "visit_note",
+     "author": "Ruth Ansari, MD, Geriatrics",
+     "facility": "OAKHAVEN SENIOR HEALTH"
+    },
+    {
+     "page": 2,
+     "patient_name": "Eleanor Fitzgerald",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-10-27",
+     "doc_kind": "after_visit_summary",
+     "author": "Ruth Ansari, MD",
+     "facility": "OAKHAVEN SENIOR HEALTH"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "DEXA scan",
+     "details": "for osteopenia and fall",
+     "specialty": null,
+     "to": null,
+     "reason": "osteopenia and fall",
+     "timing": "in 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "DEXA scan.in 2 weeks for osteopenia and fall."
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Home health referral for physical therapy and home safety evaluation",
+     "details": "physical therapy and home safety evaluation",
+     "specialty": "Home health",
+     "to": null,
+     "reason": "fall at home",
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Home health referral for physical therapy and home safety evaluation, start within 1 week."
+    },
+    {
+     "page": 1,
+     "kind": "equipment",
+     "what": "Front-wheeled walker",
+     "details": null,
+     "specialty": null,
+     "to": "medical supply",
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Front-wheeled walker, order sent to medical supply today."
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Vitamin B12 level",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": "numbness in the feet",
+     "timing": "in 1 month",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Vitamin B12 level in 1 month, for numbness in the feet."
+    },
+    {
+     "page": 1,
+     "kind": "task",
+     "what": "Request records from prior cardiologist in Ohio",
+     "details": "prior cardiologist in Ohio",
+     "specialty": "Cardiology",
+     "to": "prior cardiologist in Ohio",
+     "reason": null,
+     "timing": "this week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Request records. from her prior cardiologist in Ohio this week."
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Follow-up with Dr. Ansari",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": null,
+     "timing": "in 1 month",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Follow-up in 1 month."
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "X-ray left hip",
+     "details": "left hip",
+     "specialty": null,
+     "to": "urgent care",
+     "reason": "fall at home, bruised left hip",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "X-ray at urgent care showed no fracture."
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "DEXA scan",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": "osteopenia",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Osteopenia on DEXA in 2021."
+    },
+    {
+     "page": 1,
+     "kind": "imaging",
+     "what": "Mammogram",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": "screening",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "historical",
+     "actor": null,
+     "for_other": null,
+     "quote": "Last mammogram 06/2024, normal."
+    },
+    {
+     "page": 2,
+     "kind": "imaging",
+     "what": "Bone density scan (DEXA)",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": null,
+     "timing": "in 2 weeks",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Bone density scan (DEXA) in 2 weeks."
+    },
+    {
+     "page": 2,
+     "kind": "referral",
+     "what": "Home health nurse and physical therapist",
+     "details": "home health nurse and physical therapist",
+     "specialty": "Home health",
+     "to": null,
+     "reason": null,
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "other",
+     "for_other": null,
+     "quote": "A home health nurse and physical therapist will call you to start within 1 week."
+    },
+    {
+     "page": 2,
+     "kind": "equipment",
+     "what": "Walker",
+     "details": null,
+     "specialty": null,
+     "to": "medical supply company",
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "other",
+     "for_other": null,
+     "quote": "A walker will be delivered by the medical supply company."
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Vitamin B12 blood test",
+     "details": null,
+     "specialty": null,
+     "to": null,
+     "reason": null,
+     "timing": "in 1 month",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Vitamin B12 blood test in 1 month."
+    },
+    {
+     "page": 2,
+     "kind": "task",
+     "what": "Ask old heart doctor in Ohio for records",
+     "details": "old heart doctor in Ohio",
+     "specialty": "Cardiology",
+     "to": "old heart doctor in Ohio",
+     "reason": null,
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "We will ask your old heart doctor in Ohio for your records."
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "See Dr. Ansari again",
+     "details": null,
+     "specialty": null,
+     "to": "Dr. Ansari",
+     "reason": null,
+     "timing": "in 1 month",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "See Dr. Ansari again in 1 month."
+    }
+   ]
+  }
+ },
+ "notes": {
+  "75dc7e1c42d43737": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "Your records from your prior cardiologist in Ohio will be requested this week, between October 27 and November 2, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You will have a home health visit for physical therapy and a home safety evaluation by November 3, 2026, because of your fall at home."
+    },
+    {
+     "item": "I3",
+     "text": "You will get a DEXA scan, a bone density X-ray, by November 10, 2026, for osteopenia and your fall."
+    },
+    {
+     "item": "I4",
+     "text": "You will have a vitamin B12 level blood test by November 27, 2026, for numbness in your feet."
+    },
+    {
+     "item": "I5",
+     "text": "You will have a follow-up visit by November 27, 2026."
+    },
+    {
+     "item": "I6",
+     "text": "A front-wheeled walker was ordered for you on October 27, 2026, through a medical supply company."
+    }
+   ],
+   "questions": []
+  }
+ }
+}

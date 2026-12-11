@@ -1,0 +1,1372 @@
+{
+ "_about": "Order catalog for plain code: names, aliases and LOINC codes for common labs, imaging words, other tests, procedures and vaccines, specialties, plain words for the patient's list, and the default owner of each kind of item. Check the LOINC codes against your own lab's order catalog before you use them.",
+ "labs": {
+  "hemoglobin a1c": {
+   "aliases": [
+    "a1c",
+    "hba1c",
+    "hgb a1c",
+    "hemoglobin a1c",
+    "glycated hemoglobin",
+    "glycohemoglobin"
+   ],
+   "loinc": [
+    "4548-4",
+    "Hemoglobin A1c/Hemoglobin.total in Blood"
+   ],
+   "plain": "3-month blood sugar test",
+   "abbr": [
+    "A1c",
+    "HbA1c"
+   ]
+  },
+  "basic metabolic panel": {
+   "aliases": [
+    "bmp",
+    "basic metabolic panel",
+    "chem 7",
+    "chem-7",
+    "basic chemistry"
+   ],
+   "loinc": [
+    "51990-0",
+    "Basic metabolic panel - Blood"
+   ],
+   "plain": "blood test for kidneys and salts",
+   "abbr": [
+    "BMP"
+   ]
+  },
+  "comprehensive metabolic panel": {
+   "aliases": [
+    "cmp",
+    "comprehensive metabolic panel",
+    "chem 14",
+    "chem-14"
+   ],
+   "loinc": [
+    "24323-8",
+    "Comprehensive metabolic 2000 panel - Serum or Plasma"
+   ],
+   "plain": "blood test for kidneys, liver and salts",
+   "abbr": [
+    "CMP"
+   ]
+  },
+  "complete blood count": {
+   "aliases": [
+    "cbc",
+    "complete blood count",
+    "cbc with diff",
+    "cbc w/ diff",
+    "cbc with differential",
+    "blood count"
+   ],
+   "loinc": [
+    "58410-2",
+    "CBC panel - Blood by Automated count"
+   ],
+   "plain": "blood count",
+   "abbr": [
+    "CBC"
+   ]
+  },
+  "lipid panel": {
+   "aliases": [
+    "lipid panel",
+    "lipids",
+    "fasting lipids",
+    "fasting lipid panel",
+    "cholesterol panel",
+    "flp",
+    "cholesterol",
+    "cholesterol test",
+    "cholesterol blood test",
+    "fasting cholesterol"
+   ],
+   "loinc": [
+    "24331-1",
+    "Lipid 1996 panel - Serum or Plasma"
+   ],
+   "plain": "cholesterol test",
+   "abbr": [
+    "FLP"
+   ]
+  },
+  "thyroid stimulating hormone": {
+   "aliases": [
+    "tsh",
+    "thyroid stimulating hormone",
+    "thyroid test"
+   ],
+   "loinc": [
+    "3016-3",
+    "Thyrotropin [Units/volume] in Serum or Plasma"
+   ],
+   "plain": "thyroid blood test",
+   "abbr": [
+    "TSH"
+   ]
+  },
+  "free t4": {
+   "aliases": [
+    "free t4",
+    "ft4",
+    "free thyroxine"
+   ],
+   "loinc": [
+    "3024-7",
+    "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "thyroid hormone level",
+   "abbr": [
+    "FT4"
+   ]
+  },
+  "urine albumin creatinine ratio": {
+   "aliases": [
+    "uacr",
+    "urine albumin creatinine ratio",
+    "urine albumin/creatinine ratio",
+    "urine microalbumin",
+    "microalbumin",
+    "urine microalbumin/creatinine",
+    "albumin/creatinine ratio",
+    "acr",
+    "urine albumin",
+    "urine albumin test"
+   ],
+   "loinc": [
+    "9318-7",
+    "Albumin/Creatinine [Mass Ratio] in Urine"
+   ],
+   "plain": "urine protein test",
+   "abbr": [
+    "UACR",
+    "ACR"
+   ]
+  },
+  "vitamin d": {
+   "aliases": [
+    "vitamin d",
+    "25-oh vitamin d",
+    "25 oh vitamin d",
+    "25-hydroxyvitamin d",
+    "vit d",
+    "25(oh)d"
+   ],
+   "loinc": [
+    "62292-8",
+    "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "vitamin D level",
+   "abbr": []
+  },
+  "vitamin b12": {
+   "aliases": [
+    "b12",
+    "vitamin b12",
+    "b12 level",
+    "cobalamin"
+   ],
+   "loinc": [
+    "2132-9",
+    "Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "vitamin B12 level",
+   "abbr": [
+    "B12"
+   ]
+  },
+  "ferritin": {
+   "aliases": [
+    "ferritin"
+   ],
+   "loinc": [
+    "2276-4",
+    "Ferritin [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "iron stores test",
+   "abbr": []
+  },
+  "lead level": {
+   "aliases": [
+    "lead",
+    "lead level",
+    "blood lead",
+    "blood lead level",
+    "lead screen"
+   ],
+   "loinc": [
+    "5671-3",
+    "Lead [Mass/volume] in Blood"
+   ],
+   "plain": "lead level",
+   "abbr": []
+  },
+  "hemoglobin": {
+   "aliases": [
+    "hemoglobin",
+    "hgb",
+    "hb",
+    "h/h",
+    "hemoglobin and hematocrit",
+    "hgb/hct"
+   ],
+   "loinc": [
+    "718-7",
+    "Hemoglobin [Mass/volume] in Blood"
+   ],
+   "plain": "hemoglobin (blood count) test",
+   "abbr": [
+    "Hgb"
+   ]
+  },
+  "urinalysis": {
+   "aliases": [
+    "ua",
+    "urinalysis",
+    "urine analysis"
+   ],
+   "loinc": [
+    "24356-8",
+    "Urinalysis complete panel - Urine"
+   ],
+   "plain": "urine test",
+   "abbr": [
+    "UA"
+   ]
+  },
+  "urine culture": {
+   "aliases": [
+    "urine culture",
+    "urine cx",
+    "ucx"
+   ],
+   "loinc": [
+    "630-4",
+    "Bacteria identified in Urine by Culture"
+   ],
+   "plain": "urine culture",
+   "abbr": []
+  },
+  "prostate specific antigen": {
+   "aliases": [
+    "psa",
+    "prostate specific antigen"
+   ],
+   "loinc": [
+    "2857-1",
+    "Prostate specific Ag [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "prostate blood test",
+   "abbr": [
+    "PSA"
+   ]
+  },
+  "inr": {
+   "aliases": [
+    "inr",
+    "pt/inr",
+    "protime"
+   ],
+   "loinc": [
+    "6301-6",
+    "INR in Platelet poor plasma by Coagulation assay"
+   ],
+   "plain": "blood thinner level test",
+   "abbr": [
+    "INR"
+   ]
+  },
+  "creatinine": {
+   "aliases": [
+    "creatinine",
+    "cr",
+    "serum creatinine"
+   ],
+   "loinc": [
+    "2160-0",
+    "Creatinine [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "kidney test",
+   "abbr": []
+  },
+  "potassium": {
+   "aliases": [
+    "potassium",
+    "k+",
+    "serum potassium"
+   ],
+   "loinc": [
+    "2823-3",
+    "Potassium [Moles/volume] in Serum or Plasma"
+   ],
+   "plain": "potassium level",
+   "abbr": []
+  },
+  "magnesium": {
+   "aliases": [
+    "magnesium",
+    "mg level"
+   ],
+   "loinc": [
+    "19123-9",
+    "Magnesium [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "magnesium level",
+   "abbr": []
+  },
+  "hepatic function panel": {
+   "aliases": [
+    "hepatic function panel",
+    "liver panel",
+    "lfts",
+    "lft",
+    "liver function tests",
+    "liver tests"
+   ],
+   "loinc": [
+    "24325-3",
+    "Hepatic function 2000 panel - Serum or Plasma"
+   ],
+   "plain": "liver blood test",
+   "abbr": [
+    "LFTs",
+    "LFT"
+   ]
+  },
+  "nt-probnp": {
+   "aliases": [
+    "nt-probnp",
+    "nt probnp",
+    "probnp"
+   ],
+   "loinc": [
+    "33762-6",
+    "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "heart strain blood test",
+   "abbr": [
+    "NT-proBNP"
+   ]
+  },
+  "bnp": {
+   "aliases": [
+    "bnp",
+    "b-type natriuretic peptide"
+   ],
+   "loinc": [
+    "30934-4",
+    "Natriuretic peptide B [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "heart strain blood test",
+   "abbr": [
+    "BNP"
+   ]
+  },
+  "c-reactive protein": {
+   "aliases": [
+    "crp",
+    "c-reactive protein",
+    "c reactive protein"
+   ],
+   "loinc": [
+    "1988-5",
+    "C reactive protein [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "inflammation blood test",
+   "abbr": [
+    "CRP"
+   ]
+  },
+  "sedimentation rate": {
+   "aliases": [
+    "esr",
+    "sed rate",
+    "sedimentation rate"
+   ],
+   "loinc": [
+    "4537-7",
+    "Erythrocyte sedimentation rate by Westergren method"
+   ],
+   "plain": "inflammation blood test",
+   "abbr": [
+    "ESR"
+   ]
+  },
+  "uric acid": {
+   "aliases": [
+    "uric acid",
+    "urate"
+   ],
+   "loinc": [
+    "3084-1",
+    "Urate [Mass/volume] in Serum or Plasma"
+   ],
+   "plain": "uric acid level",
+   "abbr": []
+  },
+  "glucose challenge test": {
+   "aliases": [
+    "1 hour glucose",
+    "1-hour glucose",
+    "1 hr gtt",
+    "1-hour gtt",
+    "glucose challenge",
+    "glucose challenge test",
+    "gct",
+    "1 hour glucose tolerance test",
+    "1-hour glucose tolerance test",
+    "50 g glucose challenge",
+    "glucose drink test",
+    "glucose drink",
+    "one hour glucose"
+   ],
+   "loinc": [
+    "1504-0",
+    "Glucose [Mass/volume] in Serum or Plasma --1 hour post 50 g glucose PO"
+   ],
+   "plain": "pregnancy sugar test",
+   "abbr": [
+    "GCT",
+    "GTT"
+   ]
+  },
+  "stool immunochemical test": {
+   "aliases": [
+    "fit",
+    "fit test",
+    "fecal immunochemical test",
+    "stool fit"
+   ],
+   "loinc": [
+    "29771-3",
+    "Hemoglobin.gastrointestinal [Presence] in Stool by Immunoassay"
+   ],
+   "plain": "stool test for hidden blood",
+   "abbr": [
+    "FIT"
+   ]
+  }
+ },
+ "vague": {
+  "lab": [
+   "labs",
+   "lab work",
+   "labwork",
+   "blood work",
+   "bloodwork",
+   "blood tests",
+   "routine labs",
+   "basic labs",
+   "fasting labs",
+   "the usual labs",
+   "bloods"
+  ],
+  "imaging": [
+   "imaging",
+   "a scan",
+   "scan",
+   "x-rays",
+   "films"
+  ],
+  "referral": [
+   "specialist",
+   "a specialist",
+   "specialty referral"
+  ],
+  "diagnostic": [
+   "testing",
+   "tests",
+   "workup",
+   "work-up"
+  ]
+ },
+ "imaging": {
+  "modalities": {
+   "x-ray": [
+    "x-ray",
+    "xray",
+    "x ray",
+    "xr",
+    "radiograph",
+    "radiographs",
+    "film"
+   ],
+   "ct": [
+    "ct",
+    "cat scan",
+    "ct scan"
+   ],
+   "mri": [
+    "mri",
+    "mr",
+    "magnetic resonance"
+   ],
+   "ultrasound": [
+    "ultrasound",
+    "us",
+    "sonogram",
+    "sono",
+    "doppler"
+   ],
+   "mammogram": [
+    "mammogram",
+    "mammography",
+    "mammo"
+   ],
+   "dexa": [
+    "dexa",
+    "dxa",
+    "bone density"
+   ]
+  },
+  "parts": {
+   "lumbar spine": [
+    "lumbar spine",
+    "l-spine",
+    "l spine",
+    "lumbar",
+    "low back",
+    "lower back"
+   ],
+   "cervical spine": [
+    "cervical spine",
+    "c-spine",
+    "c spine",
+    "neck"
+   ],
+   "thoracic spine": [
+    "thoracic spine",
+    "t-spine"
+   ],
+   "brain": [
+    "brain",
+    "head"
+   ],
+   "chest": [
+    "chest",
+    "cxr",
+    "lungs"
+   ],
+   "abdomen and pelvis": [
+    "abdomen and pelvis",
+    "abd/pelvis",
+    "abdomen/pelvis",
+    "a/p"
+   ],
+   "abdomen": [
+    "abdomen",
+    "abdominal",
+    "abd"
+   ],
+   "pelvis": [
+    "pelvis",
+    "pelvic"
+   ],
+   "knee": [
+    "knee"
+   ],
+   "hip": [
+    "hip"
+   ],
+   "shoulder": [
+    "shoulder"
+   ],
+   "ankle": [
+    "ankle"
+   ],
+   "foot": [
+    "foot"
+   ],
+   "wrist": [
+    "wrist"
+   ],
+   "hand": [
+    "hand"
+   ],
+   "thyroid": [
+    "thyroid"
+   ],
+   "carotid": [
+    "carotid",
+    "carotids"
+   ],
+   "renal": [
+    "renal",
+    "kidney",
+    "kidneys"
+   ],
+   "breast": [
+    "breast",
+    "breasts"
+   ],
+   "obstetric": [
+    "obstetric",
+    "ob",
+    "fetal",
+    "growth",
+    "anatomy",
+    "pregnancy"
+   ],
+   "sinus": [
+    "sinus",
+    "sinuses"
+   ],
+   "lower extremity veins": [
+    "lower extremity venous",
+    "leg veins",
+    "dvt"
+   ],
+   "cardiac": [
+    "cardiac",
+    "heart"
+   ]
+  }
+ },
+ "diagnostics": {
+  "electrocardiogram": {
+   "aliases": [
+    "ecg",
+    "ekg",
+    "electrocardiogram",
+    "12-lead"
+   ],
+   "plain": "heart tracing (ECG)",
+   "abbr": [
+    "ECG",
+    "EKG"
+   ]
+  },
+  "echocardiogram": {
+   "aliases": [
+    "echo",
+    "echocardiogram",
+    "tte",
+    "transthoracic echo"
+   ],
+   "plain": "heart ultrasound",
+   "abbr": [
+    "TTE"
+   ]
+  },
+  "stress echocardiogram": {
+   "aliases": [
+    "stress echo",
+    "stress echocardiogram",
+    "exercise stress echo"
+   ],
+   "plain": "exercise heart ultrasound",
+   "abbr": []
+  },
+  "stress test": {
+   "aliases": [
+    "stress test",
+    "exercise stress test",
+    "treadmill stress test",
+    "nuclear stress test",
+    "pharmacologic stress test",
+    "ett"
+   ],
+   "plain": "heart stress test",
+   "abbr": [
+    "ETT"
+   ]
+  },
+  "holter monitor": {
+   "aliases": [
+    "holter",
+    "holter monitor",
+    "48-hour holter",
+    "24-hour holter",
+    "ambulatory ecg"
+   ],
+   "plain": "heart rhythm monitor",
+   "abbr": []
+  },
+  "event monitor": {
+   "aliases": [
+    "event monitor",
+    "zio",
+    "zio patch",
+    "patch monitor",
+    "30-day monitor"
+   ],
+   "plain": "heart rhythm patch",
+   "abbr": []
+  },
+  "eeg": {
+   "aliases": [
+    "eeg",
+    "electroencephalogram"
+   ],
+   "plain": "brain wave test (EEG)",
+   "abbr": [
+    "EEG"
+   ]
+  },
+  "nerve conduction study": {
+   "aliases": [
+    "emg",
+    "nerve conduction",
+    "ncs",
+    "emg/ncs",
+    "nerve conduction study"
+   ],
+   "plain": "nerve test",
+   "abbr": [
+    "EMG",
+    "NCS"
+   ]
+  },
+  "sleep study": {
+   "aliases": [
+    "sleep study",
+    "polysomnography",
+    "psg",
+    "home sleep test",
+    "hst",
+    "home sleep apnea test"
+   ],
+   "plain": "sleep study",
+   "abbr": [
+    "PSG",
+    "HST"
+   ],
+   "via": "sleep medicine"
+  },
+  "spirometry": {
+   "aliases": [
+    "spirometry",
+    "pfts",
+    "pft",
+    "pulmonary function tests",
+    "pulmonary function testing"
+   ],
+   "plain": "breathing test",
+   "abbr": [
+    "PFTs",
+    "PFT"
+   ]
+  },
+  "hearing test": {
+   "aliases": [
+    "hearing test",
+    "audiogram",
+    "hearing screen",
+    "oae",
+    "otoacoustic emissions",
+    "audiology evaluation"
+   ],
+   "plain": "hearing test",
+   "abbr": [
+    "OAE"
+   ],
+   "via": "audiology"
+  },
+  "vision screen": {
+   "aliases": [
+    "vision screen",
+    "vision screening"
+   ],
+   "plain": "vision check",
+   "abbr": [],
+   "via": "ophthalmology"
+  },
+  "ankle-brachial index": {
+   "aliases": [
+    "abi",
+    "ankle-brachial index",
+    "ankle brachial index"
+   ],
+   "plain": "leg blood flow test",
+   "abbr": [
+    "ABI"
+   ]
+  }
+ },
+ "procedures": {
+  "colonoscopy": {
+   "aliases": [
+    "colonoscopy",
+    "colo"
+   ],
+   "plain": "colonoscopy",
+   "abbr": []
+  },
+  "upper endoscopy": {
+   "aliases": [
+    "egd",
+    "upper endoscopy",
+    "endoscopy",
+    "esophagogastroduodenoscopy"
+   ],
+   "plain": "upper endoscopy (scope of the stomach)",
+   "abbr": [
+    "EGD"
+   ]
+  },
+  "skin biopsy": {
+   "aliases": [
+    "skin biopsy",
+    "punch biopsy",
+    "shave biopsy"
+   ],
+   "plain": "skin biopsy",
+   "abbr": []
+  },
+  "joint injection": {
+   "aliases": [
+    "joint injection",
+    "steroid injection",
+    "cortisone injection",
+    "knee injection",
+    "shoulder injection"
+   ],
+   "plain": "joint injection",
+   "abbr": []
+  },
+  "rho(d) immune globulin": {
+   "aliases": [
+    "rhogam",
+    "rho(d) immune globulin",
+    "anti-d"
+   ],
+   "plain": "Rh shot",
+   "abbr": []
+  },
+  "tdap vaccine": {
+   "aliases": [
+    "tdap",
+    "tdap vaccine"
+   ],
+   "plain": "Tdap vaccine (tetanus, diphtheria and whooping cough)",
+   "abbr": [
+    "Tdap"
+   ]
+  },
+  "influenza vaccine": {
+   "aliases": [
+    "flu shot",
+    "flu vaccine",
+    "influenza vaccine",
+    "influenza"
+   ],
+   "plain": "flu shot",
+   "abbr": []
+  },
+  "pneumococcal vaccine": {
+   "aliases": [
+    "pneumococcal",
+    "pneumococcal vaccine",
+    "pcv20",
+    "pcv21",
+    "prevnar",
+    "ppsv23",
+    "pneumovax"
+   ],
+   "plain": "pneumonia vaccine",
+   "abbr": [
+    "PCV20",
+    "PCV21"
+   ]
+  },
+  "covid-19 vaccine": {
+   "aliases": [
+    "covid vaccine",
+    "covid-19 vaccine",
+    "covid booster"
+   ],
+   "plain": "COVID-19 vaccine",
+   "abbr": []
+  },
+  "shingles vaccine": {
+   "aliases": [
+    "shingrix",
+    "shingles vaccine",
+    "zoster vaccine",
+    "rzv"
+   ],
+   "plain": "shingles vaccine",
+   "abbr": [
+    "RZV"
+   ]
+  },
+  "mmr vaccine": {
+   "aliases": [
+    "mmr",
+    "mmr vaccine"
+   ],
+   "plain": "MMR vaccine (measles, mumps, rubella)",
+   "abbr": [
+    "MMR"
+   ]
+  },
+  "varicella vaccine": {
+   "aliases": [
+    "varicella",
+    "varicella vaccine",
+    "chickenpox vaccine",
+    "vzv vaccine"
+   ],
+   "plain": "chickenpox vaccine",
+   "abbr": []
+  },
+  "hepatitis a vaccine": {
+   "aliases": [
+    "hep a",
+    "hepatitis a vaccine",
+    "hep a vaccine",
+    "hepa"
+   ],
+   "plain": "hepatitis A vaccine",
+   "abbr": []
+  },
+  "rsv vaccine": {
+   "aliases": [
+    "rsv vaccine",
+    "abrysvo",
+    "arexvy"
+   ],
+   "plain": "RSV vaccine",
+   "abbr": []
+  },
+  "fluoride varnish": {
+   "aliases": [
+    "fluoride varnish",
+    "fluoride"
+   ],
+   "plain": "fluoride varnish on the teeth",
+   "abbr": []
+  }
+ },
+ "specialties": {
+  "cardiology": {
+   "aliases": [
+    "cardiology",
+    "cardiologist",
+    "cards",
+    "heart doctor",
+    "cardiac"
+   ],
+   "abbr": [],
+   "plain": "cardiology"
+  },
+  "gastroenterology": {
+   "aliases": [
+    "gastroenterology",
+    "gastroenterologist",
+    "gi"
+   ],
+   "abbr": [
+    "GI"
+   ],
+   "plain": "stomach and bowel specialist"
+  },
+  "endocrinology": {
+   "aliases": [
+    "endocrinology",
+    "endocrinologist",
+    "endo"
+   ],
+   "abbr": [],
+   "plain": "endocrinology"
+  },
+  "nephrology": {
+   "aliases": [
+    "nephrology",
+    "nephrologist",
+    "renal clinic",
+    "kidney doctor"
+   ],
+   "abbr": [],
+   "plain": "nephrology"
+  },
+  "neurology": {
+   "aliases": [
+    "neurology",
+    "neurologist",
+    "neuro"
+   ],
+   "abbr": [],
+   "plain": "neurology"
+  },
+  "orthopedics": {
+   "aliases": [
+    "orthopedics",
+    "orthopedic",
+    "orthopaedics",
+    "ortho",
+    "orthopedic surgery",
+    "sports medicine"
+   ],
+   "abbr": [],
+   "plain": "orthopedics"
+  },
+  "physical therapy": {
+   "aliases": [
+    "physical therapy",
+    "pt",
+    "physiotherapy",
+    "home pt",
+    "home health pt"
+   ],
+   "abbr": [
+    "PT"
+   ],
+   "plain": "physical therapy"
+  },
+  "occupational therapy": {
+   "aliases": [
+    "occupational therapy",
+    "ot"
+   ],
+   "abbr": [
+    "OT"
+   ],
+   "plain": "occupational therapy"
+  },
+  "speech therapy": {
+   "aliases": [
+    "speech therapy",
+    "speech-language pathology",
+    "slp",
+    "speech"
+   ],
+   "abbr": [
+    "SLP"
+   ],
+   "plain": "speech therapy"
+  },
+  "ophthalmology": {
+   "aliases": [
+    "ophthalmology",
+    "ophthalmologist",
+    "eye doctor",
+    "retina",
+    "dilated eye exam",
+    "diabetic eye exam",
+    "eye exam",
+    "retinal exam"
+   ],
+   "abbr": [],
+   "plain": "ophthalmology"
+  },
+  "optometry": {
+   "aliases": [
+    "optometry",
+    "optometrist"
+   ],
+   "abbr": [],
+   "plain": "optometry"
+  },
+  "audiology": {
+   "aliases": [
+    "audiology",
+    "audiologist"
+   ],
+   "abbr": [],
+   "plain": "audiology"
+  },
+  "dermatology": {
+   "aliases": [
+    "dermatology",
+    "dermatologist",
+    "derm"
+   ],
+   "abbr": [],
+   "plain": "dermatology"
+  },
+  "pulmonology": {
+   "aliases": [
+    "pulmonology",
+    "pulmonologist",
+    "pulmonary",
+    "pulm",
+    "lung doctor"
+   ],
+   "abbr": [],
+   "plain": "pulmonology"
+  },
+  "rheumatology": {
+   "aliases": [
+    "rheumatology",
+    "rheumatologist",
+    "rheum"
+   ],
+   "abbr": [],
+   "plain": "rheumatology"
+  },
+  "urology": {
+   "aliases": [
+    "urology",
+    "urologist"
+   ],
+   "abbr": [],
+   "plain": "urology"
+  },
+  "otolaryngology": {
+   "aliases": [
+    "ent",
+    "otolaryngology",
+    "ear nose and throat",
+    "ear, nose and throat"
+   ],
+   "abbr": [
+    "ENT"
+   ],
+   "plain": "ear, nose and throat specialist"
+  },
+  "podiatry": {
+   "aliases": [
+    "podiatry",
+    "podiatrist"
+   ],
+   "abbr": [],
+   "plain": "podiatry"
+  },
+  "behavioral health": {
+   "aliases": [
+    "behavioral health",
+    "psychiatry",
+    "psychiatrist",
+    "psychology",
+    "psychologist",
+    "therapist",
+    "counseling",
+    "counselor",
+    "mental health",
+    "therapy for anxiety",
+    "talk therapy"
+   ],
+   "abbr": [],
+   "plain": "behavioral health"
+  },
+  "sleep medicine": {
+   "aliases": [
+    "sleep medicine",
+    "sleep clinic"
+   ],
+   "abbr": [],
+   "plain": "sleep medicine"
+  },
+  "nutrition": {
+   "aliases": [
+    "dietitian",
+    "nutrition",
+    "nutritionist",
+    "medical nutrition therapy",
+    "rd"
+   ],
+   "abbr": [],
+   "plain": "nutrition"
+  },
+  "diabetes education": {
+   "aliases": [
+    "diabetes education",
+    "diabetes educator",
+    "dsmes",
+    "dsme",
+    "cde"
+   ],
+   "abbr": [
+    "DSMES"
+   ],
+   "plain": "diabetes education class"
+  },
+  "allergy": {
+   "aliases": [
+    "allergy",
+    "allergist",
+    "allergy and immunology"
+   ],
+   "abbr": [],
+   "plain": "allergy"
+  },
+  "oncology": {
+   "aliases": [
+    "oncology",
+    "oncologist"
+   ],
+   "abbr": [],
+   "plain": "oncology"
+  },
+  "hematology": {
+   "aliases": [
+    "hematology",
+    "hematologist",
+    "heme"
+   ],
+   "abbr": [],
+   "plain": "hematology"
+  },
+  "obstetrics and gynecology": {
+   "aliases": [
+    "ob/gyn",
+    "obgyn",
+    "gynecology",
+    "gynecologist",
+    "obstetrics"
+   ],
+   "abbr": [],
+   "plain": "obstetrics and gynecology"
+  },
+  "maternal-fetal medicine": {
+   "aliases": [
+    "maternal-fetal medicine",
+    "mfm",
+    "perinatology"
+   ],
+   "abbr": [
+    "MFM"
+   ],
+   "plain": "high-risk pregnancy specialist"
+  },
+  "dentistry": {
+   "aliases": [
+    "dentist",
+    "dental",
+    "dental home",
+    "dentistry",
+    "pediatric dentist"
+   ],
+   "abbr": [],
+   "plain": "dentistry"
+  },
+  "home health": {
+   "aliases": [
+    "home health",
+    "home health agency",
+    "home care",
+    "visiting nurse",
+    "vna"
+   ],
+   "abbr": [],
+   "plain": "home health"
+  },
+  "pain management": {
+   "aliases": [
+    "pain management",
+    "pain clinic"
+   ],
+   "abbr": [],
+   "plain": "pain management"
+  },
+  "general surgery": {
+   "aliases": [
+    "general surgery",
+    "surgeon",
+    "surgery"
+   ],
+   "abbr": [],
+   "plain": "general surgery"
+  },
+  "vascular surgery": {
+   "aliases": [
+    "vascular surgery",
+    "vascular"
+   ],
+   "abbr": [],
+   "plain": "vascular surgery"
+  },
+  "infectious disease": {
+   "aliases": [
+    "infectious disease",
+    "id clinic"
+   ],
+   "abbr": [],
+   "plain": "infectious disease"
+  },
+  "genetics": {
+   "aliases": [
+    "genetics",
+    "genetic counseling",
+    "geneticist"
+   ],
+   "abbr": [],
+   "plain": "genetics"
+  },
+  "social work": {
+   "aliases": [
+    "social work",
+    "social worker",
+    "case management",
+    "care management"
+   ],
+   "abbr": [],
+   "plain": "social work"
+  },
+  "early intervention": {
+   "aliases": [
+    "early intervention",
+    "birth to three",
+    "ei program"
+   ],
+   "abbr": [],
+   "plain": "early intervention"
+  },
+  "wound care": {
+   "aliases": [
+    "wound care",
+    "wound clinic"
+   ],
+   "abbr": [],
+   "plain": "wound care"
+  },
+  "lactation": {
+   "aliases": [
+    "lactation",
+    "lactation consultant",
+    "breastfeeding support"
+   ],
+   "abbr": [],
+   "plain": "lactation"
+  }
+ },
+ "allowedAbbreviations": [
+  "MRI",
+  "CT",
+  "X-ray",
+  "COVID-19",
+  "RSV",
+  "DEXA",
+  "ECG",
+  "EKG",
+  "EEG",
+  "MMR",
+  "Tdap",
+  "B12"
+ ],
+ "owners": {
+  "lab": "Order entry",
+  "imaging": "Order entry",
+  "diagnostic": "Order entry",
+  "procedure": "Order entry",
+  "referral": "Referral coordinator",
+  "follow_up": "Front desk",
+  "prescription": "Clinician",
+  "equipment": "Order entry",
+  "task": "Front desk",
+  "patient": "Patient (staff to confirm)"
+ },
+ "followUpWords": [
+  "follow up",
+  "follow-up",
+  "f/u",
+  "fu",
+  "return",
+  "rtc",
+  "return to clinic",
+  "recheck",
+  "re-check",
+  "revisit",
+  "next visit",
+  "well child",
+  "well visit",
+  "check-in",
+  "nurse visit",
+  "bp check",
+  "blood pressure check"
+ ]
+}

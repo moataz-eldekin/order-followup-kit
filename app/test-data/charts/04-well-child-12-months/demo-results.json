@@ -1,0 +1,332 @@
+{
+ "chunks": {
+  "e309060e44678f9c": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Emma Castillo",
+     "dob": "2025-11-20",
+     "document_type": "Well Child Visit, 12 Months",
+     "date_of_service": "2026-11-24",
+     "doc_kind": "visit_note",
+     "author": "Hannah Okoye, MD, Pediatrics",
+     "facility": "SUNNYSIDE PEDIATRICS"
+    },
+    {
+     "page": 2,
+     "patient_name": "Emma Castillo",
+     "dob": null,
+     "document_type": "After Visit Summary",
+     "date_of_service": "2026-11-24",
+     "doc_kind": "after_visit_summary",
+     "author": "Hannah Okoye, MD",
+     "facility": "SUNNYSIDE PEDIATRICS"
+    }
+   ],
+   "items": [
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "MMR vaccine",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MMR, varicella and hepatitis A"
+    },
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Varicella vaccine",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MMR, varicella and hepatitis A"
+    },
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Hepatitis A vaccine",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MMR, varicella and hepatitis A"
+    },
+    {
+     "page": 1,
+     "kind": "procedure",
+     "what": "Fluoride varnish",
+     "details": "applied today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Fluoride varnish applied today"
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Lead level",
+     "details": "at the lab",
+     "specialty": null,
+     "reason": null,
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": "our lab closed early today",
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Lead level and hemoglobin at the lab within 1 week"
+    },
+    {
+     "page": 1,
+     "kind": "lab",
+     "what": "Hemoglobin",
+     "details": "at the lab",
+     "specialty": null,
+     "reason": null,
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": "our lab closed early today",
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Lead level and hemoglobin at the lab within 1 week"
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Referral to pediatric audiology",
+     "details": null,
+     "specialty": "Pediatric Audiology",
+     "reason": "failed hearing screen",
+     "timing": "within 2 weeks",
+     "urgency": "urgent",
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Urgent referral to pediatric audiology for failed hearing screen"
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "Referral to pediatric dentist",
+     "details": "first dental visit",
+     "specialty": "Pediatric Dentistry",
+     "reason": "first dental visit",
+     "timing": "within 6 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Refer to pediatric dentist for first dental visit within 6 months"
+    },
+    {
+     "page": 1,
+     "kind": "follow_up",
+     "what": "Return at 15 months for well child check",
+     "details": null,
+     "specialty": null,
+     "reason": "well child check",
+     "timing": "15 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Return at 15 months for well child check"
+    },
+    {
+     "page": 1,
+     "kind": "referral",
+     "what": "ENT referral for Noah",
+     "details": null,
+     "specialty": "ENT",
+     "reason": "repeated ear infections (4 this year)",
+     "timing": null,
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": "older brother Noah",
+     "quote": "Recommended an ENT referral for Noah"
+    },
+    {
+     "page": 2,
+     "kind": "procedure",
+     "what": "MMR shot",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "MMR, chickenpox (varicella) and hepatitis A shots"
+    },
+    {
+     "page": 2,
+     "kind": "procedure",
+     "what": "Varicella shot",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "chickenpox (varicella) and hepatitis A shots"
+    },
+    {
+     "page": 2,
+     "kind": "procedure",
+     "what": "Hepatitis A shot",
+     "details": "given today",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "varicella) and hepatitis A shots"
+    },
+    {
+     "page": 2,
+     "kind": "procedure",
+     "what": "Fluoride varnish",
+     "details": "on her teeth",
+     "specialty": null,
+     "reason": null,
+     "timing": "today",
+     "urgency": null,
+     "condition": null,
+     "status": "done_today",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Fluoride varnish on her teeth"
+    },
+    {
+     "page": 2,
+     "kind": "lab",
+     "what": "Blood tests for lead and hemoglobin",
+     "details": "at our lab, walk-in, no appointment",
+     "specialty": null,
+     "reason": null,
+     "timing": "within 1 week",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "Blood tests for lead and hemoglobin at our lab within 1 week"
+    },
+    {
+     "page": 2,
+     "kind": "diagnostic",
+     "what": "Hearing test with a pediatric audiologist",
+     "details": null,
+     "specialty": "Pediatric Audiology",
+     "reason": null,
+     "timing": "within 2 weeks",
+     "urgency": "urgent",
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "Hearing test with a pediatric audiologist within 2 weeks"
+    },
+    {
+     "page": 2,
+     "kind": "referral",
+     "what": "First dentist visit",
+     "details": null,
+     "specialty": null,
+     "reason": "first dentist visit",
+     "timing": "within 6 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "patient",
+     "for_other": null,
+     "quote": "First dentist visit within 6 months"
+    },
+    {
+     "page": 2,
+     "kind": "follow_up",
+     "what": "15-month checkup",
+     "details": null,
+     "specialty": null,
+     "reason": "checkup",
+     "timing": "15 months",
+     "urgency": null,
+     "condition": null,
+     "status": "ordered",
+     "actor": "clinic",
+     "for_other": null,
+     "quote": "= 15-month checkup"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "b92a7ae342c66ef3": {
+   "steps": [
+    {
+     "item": "I1",
+     "text": "You need a lead level test at the lab by December 1, 2026."
+    },
+    {
+     "item": "I2",
+     "text": "You need a hemoglobin test at the lab by December 1, 2026."
+    },
+    {
+     "item": "I3",
+     "text": "You have a visit with audiology by December 8, 2026, because of a failed hearing screen."
+    },
+    {
+     "item": "I4",
+     "text": "You have a first dental visit with dentistry by May 24, 2027."
+    },
+    {
+     "item": "I5",
+     "text": "You have a follow-up visit for a well child check at 15 months of age. No calendar date is set yet."
+    }
+   ],
+   "questions": [
+    {
+     "flag": "F2",
+     "text": "The follow-up says \"15 months\" but no calendar date is given. What specific date or date range should the follow-up visit be scheduled for?"
+    }
+   ]
+  }
+ }
+}

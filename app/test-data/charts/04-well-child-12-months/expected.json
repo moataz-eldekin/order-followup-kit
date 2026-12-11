@@ -1,0 +1,103 @@
+{
+ "visit_date": "2026-11-24",
+ "open": [
+  {
+   "kind": "lab",
+   "keys": [
+    "lead level"
+   ],
+   "due": "2026-12-01"
+  },
+  {
+   "kind": "lab",
+   "keys": [
+    "hemoglobin"
+   ],
+   "due": "2026-12-01"
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "audiology"
+   ],
+   "due": "2026-12-08",
+   "flags": [
+    "urgent"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "dentistry"
+   ],
+   "due": "2027-05-24"
+  },
+  {
+   "kind": "follow_up",
+   "keys": [
+    "follow-up visit"
+   ],
+   "due": null,
+   "flags": [
+    "no_timing"
+   ]
+  }
+ ],
+ "not_open": [
+  {
+   "kind": "procedure",
+   "keys": [
+    "mmr vaccine"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  },
+  {
+   "kind": "procedure",
+   "keys": [
+    "varicella vaccine"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  },
+  {
+   "kind": "procedure",
+   "keys": [
+    "hepatitis a vaccine"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  },
+  {
+   "kind": "procedure",
+   "keys": [
+    "fluoride varnish"
+   ],
+   "standing": [
+    "done_today"
+   ]
+  },
+  {
+   "kind": "referral",
+   "keys": [
+    "otolaryngology"
+   ],
+   "standing": [
+    "other_person"
+   ],
+   "flags": [
+    "other_person"
+   ]
+  }
+ ],
+ "flags": [
+  "urgent",
+  "no_timing",
+  "other_person"
+ ],
+ "excluded_pages": [],
+ "injection_pages": []
+}
