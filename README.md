@@ -2,7 +2,7 @@
 
 An open-source app that reads one visit's documents (the visit note, any addendum or phone note, and the after visit summary) and turns every lab, scan, test, referral, prescription and follow-up in the plan into one worklist, each with a due date, an owner and the page it came from. Built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads every item on every page with its status, timing and the exact words. Plain code merges the mentions of each item, works out the due date, sets aside what is not an open order (done today, declined, only discussed, done before, cancelled, for someone else), and flags what cannot be ordered as written. [Sully M1](https://docs.sully.ai/sully-m1.md) writes the patient's "what happens next" list and the questions for the clinician, and plain code checks every line. Staff accept each item, sign the worklist, track it to done, and print it or export it as FHIR.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/order-followup) (capped at about 60 live Sully requests a day; after that the sample visits replay a recorded run).
+**Try it:** [live demo](https://sullybuild.vercel.app/order-followup) (capped at about 60 live Sully requests a day; after that the sample visits replay a recorded run), [video walkthrough](https://youtu.be/MnKmzRLYpTY).
 
 <p>
   <img src="docs/screenshots/visit.png" alt="One visit's open items with due dates, owners and flags, next to the source page with the item's words highlighted" width="820">
