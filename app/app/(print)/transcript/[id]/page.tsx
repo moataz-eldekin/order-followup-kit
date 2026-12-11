@@ -31,6 +31,8 @@ export default async function WorklistPrintPage({ params }: PageProps<"/transcri
   const flagById = new Map(p.flags.map((f) => [f.id, f]));
   const questionFor = new Map(p.questions.map((q) => [q.flag, q.text]));
   const stepFor = new Map(p.steps.map((s) => [s.item, s]));
+  // The clinician who wrote the visit note, as its page header says (not the staff member signed in).
+  const visitAuthor = p.sources.find((s) => s.kind === "visit_note" && s.author)?.author ?? null;
   // The patient's list: accepted and undecided items. When staff changed the date, plain code's own line with the new date
   // replaces M1's line, so the page never shows a date staff no longer use.
   const patientSteps = open
@@ -60,7 +62,7 @@ export default async function WorklistPrintPage({ params }: PageProps<"/transcri
           </dd>
           <dt className="text-graphite">Visit</dt>
           <dd>
-            {chart.title}, {longDay(chart.visitDate)}, {chart.provider.name}
+            {chart.title}, {longDay(chart.visitDate)}{visitAuthor ? `, ${visitAuthor}` : ""}
           </dd>
           <dt className="text-graphite">Documents</dt>
           <dd>{p.sources.map((s) => `${s.title}${s.date ? ` (${longDay(s.date)})` : ""}`).join("; ")}</dd>
@@ -154,7 +156,7 @@ export default async function WorklistPrintPage({ params }: PageProps<"/transcri
           </div>
           <h2 className="text-[26px] font-medium tracking-[-0.02em]">What happens next, {firstName}</h2>
           <p className="text-[14px] text-graphite">
-            From your visit on {longDay(chart.visitDate)} with {chart.provider.name}. Call us at {clinic.phone || "the clinic"} if a date does not work for you or you have not heard from us.
+            From your visit on {longDay(chart.visitDate)}{visitAuthor ? ` with ${visitAuthor}` : ""}. Call us at {clinic.phone || "the clinic"} if a date does not work for you or you have not heard from us.
           </p>
           <ol className="flex flex-col gap-3 text-[16px] leading-[1.5]">
             {patientSteps.map(({ it, step }) => (
